@@ -10,12 +10,12 @@ canvas {
 
 h1 {
   text-align: center;
-  color:palevioletred;
+  color: rgb(43, 168, 128);
 }
 
 p {
   text-align: center;
-  color: blanchedalmond;
+  color: white;
   margin-left: 30%;
   margin-right: 30%;
 }
@@ -28,4 +28,8 @@ img {
   display: block;
   padding-top: 20px;
   margin: auto;
+}
+
+.topnav a:hover {
+  color: #9E4CE6;
 }
