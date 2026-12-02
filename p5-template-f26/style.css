@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Bahiana&family=Bitcount:wght@100..900&display=swap');
 
 html{
-  font-family: Bahiana-Regular;
+  font-family: Bahiana;
   font-weight: 400px;
   font-style: normal;
 }
@@ -27,6 +27,7 @@ p {
   color: white;
   margin-left: 30%;
   margin-right: 30%;
+  font-size: 30px;
 }
 
 a {
