@@ -1,37 +1,16 @@
-let soundfile, fft; 
+let img1;
+let img2;
+let canvas;
 
 async function setup() {
- createCanvas(800, 800);
- soundfile = await loadSound('/assets/mySong.mp3');
- textAlign(CENTER);
- textSize(10);
-
- fft = new p5.FFT();
- soundfile.connect(fft);
- soundfile.loop();
-}
-
-function mousePressed() {
- if(!soundfile.isPlaying()) {
-   soundfile.play();
- }
- else {
-   soundfile.stop();
- }
+  canvas = createCanvas(373,413);
+  canvas.parent("sketch-holder")
+  img1 = await loadImage("Assets/AboutPIC.jpg");
+  //img2 = await loadImage("Assets/LB Logo.png")
 }
 
 function draw() {
- background(0);
- 
- text('tap to play', width/2, height/2 - 20);
- let spectrum = fft.analyze();
- 
- noStroke();
- fill(0,255,0);
-
- for (let i = 0; i < spectrum.length; i++) {
-   let x = map(i, 0, spectrum.length, 0, width);     
-   let h = -height + map(spectrum[i], 0, 0.1, height, 0);
-   rect(x, height, width / spectrum.length, h * 4)
- }
+  background(255);
+  image(img1,0,0,373,413);
+  //image(img2,400,0,200,200);
 }
